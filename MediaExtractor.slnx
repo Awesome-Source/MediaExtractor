@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MediaExtractor/MediaExtractor.csproj" />
+  <Project Path="MediaExtractor.Tests/MediaExtractor.Tests.csproj" />
+</Solution>
